@@ -1,0 +1,8 @@
+<suite name="Contact Form Suite">
+	<test name="All Contact Tests">
+		<classes>
+		<class name="tests.ValidContactTest"/>
+		<class name="tests.InvalidContactTest"/>
+	</classes>
+	</test>	
+</suite>
